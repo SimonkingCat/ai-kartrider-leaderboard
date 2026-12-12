@@ -50,6 +50,12 @@
 
 数据中的“可信度”沿用记录库。确证表示画面读数清晰或多处相符，单源表示仅有一处依据，推断表示身份或项目仍待核实。它们描述来源，不等同于 A/B/C。没有复核记录时不授予 A 级。
 
+## 待核
+
+| 地图 | 成绩 | UP | 原片 | 为什么暂不排 | 补什么就能上榜 |
+|---|---|---|---|---|---|
+| 城镇高速公路 | 1:30.96 | oMYSTICo | [BV1JFCozQEtj](https://www.bilibili.com/video/BV1JFCozQEtj/?t=102) | 结算画面清楚，但没说明是在端游里实跑还是模拟器／离线回放，归不了组；改装条件也没写 | 作者在评论或简介补一句运行环境和车辆设置。核实后若归模拟器组，会超过现第一 1:30.98 |
+
 ## 投稿与纠错
 
 填写 [成绩投稿表](https://github.com/SimonkingCat/ai-kartrider-leaderboard/issues/new?template=record.yml)，或在 [BV1DeyNz8EhS 评论区](https://www.bilibili.com/video/BV1DeyNz8EhS/#reply) 留下原片 BV、分 P、地图、环境和结算时间点。纠错请附原记录和可复查的依据。
