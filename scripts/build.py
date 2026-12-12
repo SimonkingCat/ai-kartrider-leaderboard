@@ -1,0 +1,154 @@
+"""从人工复核的记录库导出公开字段并同步榜首。"""
+import argparse
+import csv
+import json
+import re
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+GROUPS = ("官服实跑", "模拟器·离线回放")
+# 旧表没有排名列。按原片及用时匹配，避免误收同一 BV 的训练或补报。
+REVIEWED = set("""
+BV12p1czLEDw 1:35.36
+BV1wdyzz5Eo6 1:32.33
+BV1pS1pzTEUT 1:32.30
+BV1cSkpz4E7X 1:31.98
+BV1oekhzBE5H 1:34.21
+BV1XykYzzE4v 1:31.96
+BV11UCcz6EBh 1:31.88
+BV1DDCTzYEgS 1:51.15
+BV1UFCgzNEzA 1:31.69
+BV1HfCGzYECW 1:31.63
+BV1CVCGzPEAS 1:37.39
+BV1n7kSzAESY 1:31.53
+BV1qwkZzLETS 1:33.10
+BV1FJCczhE74 1:31.48
+BV1qeCjzKE83 1:31.51
+BV1MiCJzaESy 1:31.08
+BV1YoCszpEBn 1:30.98
+BV19gCFzmEUW 1:47.53
+BV155CozGEi6 1:46.89
+BV1zXCbzrERN 2:02.20
+BV1CkCbzEE1n 1:59.98
+BV1aaCgzVEtf 1:48.78
+BV15AkZz1ES6 1:47.08
+BV12XCqzCETM 1:04.48
+BV1DUCtzxEKL 1:41.28
+BV182CqzUEww 0:44.28
+BV1k3CHz4EUr 0:43.90
+BV1ZtkhzkEXG 1:03.53
+BV12jCjzmEz2 2:02.40
+BV1qQCfz9EaQ 2:00.84
+BV1uw1mzjEUU 1:50.84
+BV1N3CGziEEV 1:50.83
+BV1LRCizWE2e 1:26.94
+BV1zrCpzRE4Z 1:53.85
+BV17Yk9zBEaD 1:25.85
+BV1cQyAz3EZs 2:00.38
+""".strip().splitlines())
+
+
+def convert(row):
+    def field(prefix):
+        name, = [n for n in row if n.startswith(prefix)]
+        return row[name].strip()
+
+    bv, time = field("BV 号"), field("成绩时间")
+    group = field("环境").replace("模拟器/离线回放", GROUPS[1])
+    url, source = field("视频链接"), field("数据来源")
+    confidence, mid = field("可信度"), field("UP mid")
+    if (bv, time) == ("BV1YoCszpEBn", "1:30.98"):
+        url = f"https://www.bilibili.com/video/{bv}/?p=1&t=101"
+    if not (re.fullmatch(r"BV[0-9a-zA-Z]{10}", bv) and mid.isdecimal()
+            and re.fullmatch(r"\d+:[0-5]\d(?:\.\d{1,3})?", time)
+            and group in (*GROUPS, "未明确")):
+        raise ValueError((bv, time, mid, group))
+    if url and not re.fullmatch(
+        rf"https://www\.bilibili\.com/video/{bv}/\?(?:p=\d+&)?t=\d+(?:\.\d+)?", url
+    ):
+        raise ValueError(bv)
+    status = row.get("可排名", "").strip()
+    if status not in ("", "是", "否"):
+        raise ValueError(f"{bv} 可排名须填是或否")
+    ranked = status == "是" if status else f"{bv} {time}" in REVIEWED
+    if ranked:
+        if (group not in GROUPS or not url or confidence == "推断"
+                or "画面" not in source or not re.fullmatch(r"\d+:\d\d\.\d\d", time)):
+            raise ValueError(f"{bv} 请复核分组、结算与定位")
+        note = "常规单车完赛"
+        if group == GROUPS[0]:
+            note += "，按作者实机说明归组"
+        if bv == "BV1YoCszpEBn":
+            note += "，101.5 秒榜面显示最终成绩"
+    elif confidence == "推断":
+        note = "AI 身份或地图待核"
+    elif not url:
+        note = "来源报时，未定位独立结算"
+    elif group == "未明确":
+        note = "运行环境待核"
+    elif "训练" in field("备注").split("。")[0] or bv in ("BV13kkbzxEwi", "BV1CVCGzPEAS"):
+        note = "训练记录"
+    else:
+        note = "未纳入常规单车排名"
+    return dict(地图=field("地图名"), 游戏版本=field("游戏版本"), 环境=group,
+                成绩=time, 车=field("用的车"), AI方法=field("AI 名称"),
+                UP昵称=field("UP 主昵称"), UPmid=mid, BV=bv, 成绩链接=url,
+                发布日期=field("发布日期"), 可信度=confidence, 来源类型=source,
+                说明=("可排名｜" if ranked else "仅存档｜") + note)
+
+
+def duration(row):
+    minutes, seconds = row["成绩"].split(":")
+    return int(minutes) * 6000 + int(seconds.replace(".", ""))
+
+
+def leaders(rows):
+    groups = {}
+    for row in rows:
+        if row["说明"].startswith("可排名｜"):
+            groups.setdefault((row["地图"], row["环境"]), []).append(row)
+    lines = ["| 地图 | 环境 | 用时 ↗ | UP 主 | 赛车 |", "|---|---|---:|---|---|"]
+    for track, env in sorted(groups):
+        runs = groups[track, env]
+        best = min(map(duration, runs))
+        for r in runs:
+            if duration(r) == best:
+                lines.append(f'| {track} | {env} | [{r["成绩"]}]({r["成绩链接"]}) '
+                             f'| {r["UP昵称"]} | {r["车"] or "未注明"} |')
+    print(len(rows), "条记录", len(groups), "组", sum(map(len, groups.values())), "趟参排")
+    return "\n".join(lines)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("csv", type=Path)
+    parser.add_argument("--as-of", required=True, help="北京时间 YYYY-MM-DD HH:MM")
+    args = parser.parse_args()
+    stamp = datetime.strptime(args.as_of, "%Y-%m-%d %H:%M").strftime("%Y-%m-%d %H:%M")
+    with args.csv.open(encoding="utf-8-sig", newline="") as f:
+        rows = [convert(row) for row in csv.DictReader(f)]
+    if not rows:
+        raise ValueError("空记录库")
+    readme = ROOT / "README.md"
+    before, rest = readme.read_text(encoding="utf-8").split("<!-- board -->")
+    _, after = rest.split("<!-- end -->")
+    board = f"数据截至 {stamp}（北京时间）\n\n{leaders(rows)}"
+    html = ROOT / "docs/index.html"
+    page = html.read_text(encoding="utf-8")
+    page = re.sub(r"<time>.*?</time>", f"<time>{stamp}</time>", page)
+    data = ROOT / "data"
+    data.mkdir(exist_ok=True)
+    with (data / "records.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    payload = (json.dumps(rows, ensure_ascii=False, indent=2) + "\n").encode()
+    for folder in (data, ROOT / "docs"):
+        (folder / "records.json").write_bytes(payload)
+    readme.write_bytes(f"{before}<!-- board -->\n{board}\n<!-- end -->{after}".encode())
+    html.write_bytes(page.encode())
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,65 @@
+name: 成绩投稿
+description: 提交一趟有原片可查的 AI 单车成绩
+title: "[成绩] 地图 / 环境 / 用时"
+body:
+  - type: input
+    id: track
+    attributes:
+      label: "地图及方向"
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: "游戏版本、区服、模式、速度与圈数"
+    validations:
+      required: true
+  - type: input
+    id: result
+    attributes:
+      label: "成绩（分:秒.百分秒）"
+    validations:
+      required: true
+  - type: input
+    id: video
+    attributes:
+      label: "原片 BV 和分 P（单 P 请填 P1）"
+    validations:
+      required: true
+  - type: input
+    id: timestamp
+    attributes:
+      label: "成绩出现时间（分:秒）"
+    validations:
+      required: true
+  - type: input
+    id: kart
+    attributes:
+      label: "车名、等级、改装及飞宠"
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: "AI 方法与控制证据（实时决策、TAS 或规则脚本，附对应回放或日志位置）"
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 运行环境
+      options:
+        - 官服实跑
+        - 模拟器·离线回放
+        - 未明确
+    validations:
+      required: true
+  - type: dropdown
+    id: consent
+    attributes:
+      label: 是否同意按 MIT 收录所提交的成绩数据（不含视频画面）
+      options:
+        - 同意
+        - 不同意
+    validations:
+      required: true

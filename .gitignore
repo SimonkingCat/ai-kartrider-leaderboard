@@ -1,0 +1,10 @@
+/CHECK.md
+/.handoff/
+/kart-board.bundle
+/prompt.txt
+/last.txt
+/run.log
+*.local.json
+.env*
+__pycache__/
+*.pyc
