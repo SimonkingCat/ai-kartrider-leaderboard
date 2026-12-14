@@ -46,6 +46,15 @@ BV1LRCizWE2e 1:26.94
 BV1zrCpzRE4Z 1:53.85
 BV17Yk9zBEaD 1:25.85
 BV1cQyAz3EZs 2:00.38
+BV1jTC1z7EiZ 1:28.16
+BV1Kfywz2E1v 1:17.08
+BV1VhyNzYEps 1:59.95
+BV1hkC2zGEzS 1:21.23
+BV1wjyTzDEGo 1:30.67
+BV1deC2zmEPk 1:24.57
+BV1x8C1zaE7R 1:38.19
+BV1upC1zTEaN 1:17.66
+BV1csCUzYEiX 1:30.27
 """.strip().splitlines())
 
 
@@ -81,6 +90,12 @@ def convert(row):
             note += "，按作者实机说明归组"
         if bv == "BV1YoCszpEBn":
             note += "，101.5 秒榜面显示最终成绩"
+    elif bv in ("BV1sMyNzEEMN", "BV1wgCkzUEfR", "BV1Z1C1znE1c"):
+        note = "来源报时，无结算画面" + ("，运行环境待核" if confidence == "推断" else "")
+    elif bv == "BV1RYC2zEEwZ":
+        note = "AI 驾驶与运行环境待核"
+    elif bv in ("BV1cGCkz7Eub", "BV1RoCmzDE35"):
+        note = "复古 L2，不纳入常规排名"
     elif confidence == "推断":
         note = "AI 身份或地图待核"
     elif not url:

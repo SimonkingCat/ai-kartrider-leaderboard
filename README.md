@@ -4,18 +4,23 @@
 
 [查看各组前五](https://simonkingcat.github.io/ai-kartrider-leaderboard/) · [提交成绩](https://github.com/SimonkingCat/ai-kartrider-leaderboard/issues/new?template=record.yml) · [CSV](data/records.csv) · [JSON](data/records.json)
 
+第 2 期视频介绍本次榜首变化。
+
 ## 各图各组当前第一
 
 <!-- board -->
-数据截至 2026-12-12 19:11（北京时间）
+数据截至 2026-12-14 13:30（北京时间）
 
 | 地图 | 环境 | 用时 ↗ | UP 主 | 赛车 |
 |---|---|---:|---|---|
-| 冰山滑雪场 | 官服实跑 | [2:00.38](https://www.bilibili.com/video/BV1cQyAz3EZs/?t=132) | Black·Lotus. | 疾影 迅 |
+| 冰山滑雪场 | 官服实跑 | [1:59.95](https://www.bilibili.com/video/BV1VhyNzYEps/?t=130) | Black·Lotus. | 疾影 迅，无改 |
 | 冰山滑雪场 | 模拟器·离线回放 | [2:00.84](https://www.bilibili.com/video/BV1qQCfz9EaQ/?t=132) | Black·Lotus. | 疾影 迅 |
+| 冰河冰峰裂谷 | 模拟器·离线回放 | [1:28.16](https://www.bilibili.com/video/BV1jTC1z7EiZ/?t=98) | 28岁老登儿 | 疾影 迅 |
+| 冰河破碎雪原 | 模拟器·离线回放 | [1:38.19](https://www.bilibili.com/video/BV1x8C1zaE7R/?t=110) | 浅度学习_ | 疾影 迅，无改 |
 | 城镇公路 | 模拟器·离线回放 | [1:03.53](https://www.bilibili.com/video/BV1ZtkhzkEXG/?t=70) | skyuzo | 光明骑士 |
+| 城镇手指 | 模拟器·离线回放 | [1:17.66](https://www.bilibili.com/video/BV1upC1zTEaN/?t=90) | 明山与 | 光明骑士 迅（原厂） |
 | 城镇高速公路 | 官服实跑 | [1:34.21](https://www.bilibili.com/video/BV1oekhzBE5H/?t=101) | 5tar1ight | 无改 |
-| 城镇高速公路 | 模拟器·离线回放 | [1:30.98](https://www.bilibili.com/video/BV1YoCszpEBn/?p=1&t=101) | 酷奇今天吃什么 | 光明骑士 迅，原厂 |
+| 城镇高速公路 | 模拟器·离线回放 | [1:30.27](https://www.bilibili.com/video/BV1csCUzYEiX/?t=99) | whoiszero_ | 疾影 迅 |
 | 大城堡秘密地下室 | 模拟器·离线回放 | [1:50.84](https://www.bilibili.com/video/BV1uw1mzjEUU/?t=120) | 浅度学习_ | 光明骑士 迅，原版无改 |
 | 太空蜿蜒跑道 | 模拟器·离线回放 | [1:41.28](https://www.bilibili.com/video/BV1DUCtzxEKL/?t=113) | zhenyuMax | 疾影 迅 |
 | 森林发夹 | 模拟器·离线回放 | [1:59.98](https://www.bilibili.com/video/BV1CkCbzEE1n/?t=127) | skyuzo | 残破玩偶宝宝 迅，默认部件未改 |
@@ -23,10 +28,12 @@
 | 沙漠古老水渠 | 官服实跑 | [1:50.83](https://www.bilibili.com/video/BV1N3CGziEEV/?t=122) | 5tar1ight | 光明骑士 迅 |
 | 沙漠旋转工地 | 模拟器·离线回放 | [1:47.08](https://www.bilibili.com/video/BV15AkZz1ES6/?t=115) | foreflying | 白骑士，无改 |
 | 海盗绝壁海湾 | 模拟器·离线回放 | [1:46.89](https://www.bilibili.com/video/BV155CozGEi6/?t=117) | TGG总冠军低调 | 疾影 迅 |
+| 深渊之都地平线 | 模拟器·离线回放 | [1:17.08](https://www.bilibili.com/video/BV1Kfywz2E1v/?t=89) | 浅度学习_ | 诛仙四剑 迅，无改 |
 | 滨海大道赛道9 | 模拟器·离线回放 | [0:43.90](https://www.bilibili.com/video/BV1k3CHz4EUr/?t=53) | 闪光的肉蘑菇 | 光明骑士 迅 |
 | 矿山曲折滑坡 | 模拟器·离线回放 | [1:04.48](https://www.bilibili.com/video/BV12XCqzCETM/?t=72) | foreflying | 黄金风翼 V1，无改无鸟 |
 | 童话世界彩虹之门 | 模拟器·离线回放 | [1:53.85](https://www.bilibili.com/video/BV1zrCpzRE4Z/?t=124) | 浅度学习_ | 无改，车型有冲突 |
-| 龙行华夏武当山道之韵 | 模拟器·离线回放 | [1:25.85](https://www.bilibili.com/video/BV17Yk9zBEaD/?t=96) | TGG总冠军低调 | 未注明 |
+| 龙行华夏天门山奇观之旅 | 模拟器·离线回放 | [1:21.23](https://www.bilibili.com/video/BV1hkC2zGEzS/?t=91) | TGG总冠军低调 | 光明骑士 迅，无飞宠 |
+| 龙行华夏武当山道之韵 | 模拟器·离线回放 | [1:24.57](https://www.bilibili.com/video/BV1deC2zmEPk/?t=96) | TGG总冠军低调 | 黄金风翼 V1，无飞宠 |
 <!-- end -->
 
 第一指本榜已收录的同图、同环境常规单车最快用时。车型、配置和控制方法可能不同。没有可比成绩的组别留空，不认定全站或世界纪录。
@@ -54,7 +61,14 @@
 
 | 地图 | 成绩 | UP | 原片 | 为什么暂不排 | 补什么就能上榜 |
 |---|---|---|---|---|---|
-| 城镇高速公路 | 1:30.96 | oMYSTICo | [BV1JFCozQEtj](https://www.bilibili.com/video/BV1JFCozQEtj/?t=102) | 结算画面清楚，但没说明是在端游里实跑还是模拟器／离线回放，归不了组；改装条件也没写 | 作者在评论或简介补一句运行环境和车辆设置。核实后若归模拟器组，会超过现第一 1:30.98 |
+| 城镇高速公路 | 1:30.96 | oMYSTICo | [BV1JFCozQEtj](https://www.bilibili.com/video/BV1JFCozQEtj/?t=102) | 结算画面清楚，但没说明是在端游里实跑还是模拟器／离线回放，归不了组；改装条件也没写 | 作者在评论或简介补一句运行环境和车辆设置。核实后按环境归组 |
+| 城镇高速公路 | 1:30.51 | 是安德鲁呀 | [BV1Z1C1znE1c](https://www.bilibili.com/video/BV1Z1C1znE1c/?t=103) | 简介明确是 KartSim，冲线后直接切到 AI 榜，没有本趟结算画面 | 补同趟从冲线到最终结算的连续画面和时间点，按结算用时排名 |
+| 城镇手指 | 1:12.68 | 云霄9653 | [BV1RYC2zEEwZ](https://www.bilibili.com/video/BV1RYC2zEEwZ/?t=86) | 结算清楚，但实跑卡不能证明运行环境，AI 驾驶也仅据对照片推断 | 作者确认本趟由 AI 驾驶，并说明是端游实跑还是模拟器／离线回放 |
+| 滨海大道赛道9 | 0:41.76 | Black·Lotus. | [BV138CQzdEN5](https://www.bilibili.com/video/BV138CQzdEN5/?t=55) | 结算清楚，原片未说明运行环境 | 作者在评论或简介说明本趟是端游实跑还是模拟器／离线回放 |
+
+是安德鲁呀的城镇高速公路 [1:30.71](https://www.bilibili.com/video/BV1wgCkzUEfR/?t=100) 和 [1:30.92](https://www.bilibili.com/video/BV1sMyNzEEMN/?t=0) 也需补同趟结算画面和时间点，后者还需确认运行环境。
+
+以下成绩已有结算画面，待作者说明各趟运行环境后归组：Black·Lotus. 的[滨海大道风景 1:41.58](https://www.bilibili.com/video/BV1Z1C1znEUc/?t=114)、[龙行华夏街头狂飙 1:57.20](https://www.bilibili.com/video/BV1AeC1zfESY/?t=130)、[月光之城秘密通道 1:45.39](https://www.bilibili.com/video/BV1G4CQzZEhf/?t=118)，以及 TakinWich 的[环游世界意大利比萨斜塔 0:58.49](https://www.bilibili.com/video/BV1WNyAzkEV2/?t=1274)。
 
 ## 投稿与纠错
 
@@ -69,7 +83,7 @@
 在外部记录库中追加核实后的行，可增设“可排名”列填“是”或“否”。留空时仅匹配脚本内已复核的 BV 和成绩，新成绩默认存档。用 Python 3 标准库从仓库根目录运行下例，替换输入文件和北京时间。
 
 ```sh
-python scripts/build.py records-source.csv --as-of "2026-12-12 19:11"
+python scripts/build.py records-source.csv --as-of "2026-12-14 13:30"
 ```
 
 脚本同步 CSV、两份 JSON、榜首表及页面时间。GitHub Pages 发布源选 main 分支的 `/docs`。
