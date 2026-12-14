@@ -28,6 +28,9 @@ small{display:block;margin:0;font-size:12px}
 li a{font:bold 19px monospace}
 li:first-child b,li:first-child a{color:#ff626c}
 a:hover{color:#ffb6bd}
+aside{margin-top:12px;padding:15px 18px;background:#19191c;border-left:3px solid #edbd58}
+aside strong{color:#ffd56b}aside a{font-weight:bold;color:#fff}aside p{overflow-wrap:anywhere}
+.notice{border-left:3px solid #ff3544;padding-left:14px}.note{font-size:13px;color:#bbb}
 </style>
 <main>
 <header>
@@ -36,6 +39,9 @@ a:hover{color:#ffb6bd}
 <p>截至 <time>2026-12-14 13:30</time>（北京时间）</p>
 <p>同图同组取前五，点用时看原片。车型与配置可能不同，榜首不自动获得 A 级认证。</p>
 <p><a href="https://github.com/SimonkingCat/ai-kartrider-leaderboard#排名规则">排名与认证规则</a>　·　<a href="records.json">数据下载</a></p>
+<p class="notice">第 2 期更正　明山与 <a href="https://www.bilibili.com/video/BV1upC1zTEaN/?t=1">1:17.66 属于城镇破碎手指</a>。原版城镇手指的云霄9653 <a href="https://www.bilibili.com/video/BV1RYC2zEEwZ/?t=86">1:12.68</a> 环境待核，两图分开排。</p>
+<p>模拟器组指 AI 在自建模拟器里训练几百万局后跑出的成绩。具体局数以作者披露为准。两组各自对照同环境的人类成绩。</p>
+<p>人类最快按版本、区服、测法分列，不分车。无官方公开榜，取自原始录像结算画面。仅指本次查到的公开资料，含转载。<a href="humans.json">下载人类数据</a></p>
 </header>
 <div class="bar"><strong id="summary" role="status">读取成绩中…</strong><select aria-label="选择地图"><option value="">全部地图</option></select></div>
 <div id="board"></div>
@@ -54,16 +60,18 @@ function score(run) {
   const [m,s] = run.成绩.split(':')
   return Number(m)*6000 + Number(s.replace('.', ''))
 }
-function show(rows) {
+function show([rows, humans]) {
   const runs = rows.filter(r => r.说明.startsWith('可排名｜')).sort((a,b) => score(a)-score(b))
   const tracks = [...new Set(runs.map(r => r.地图))].sort((a,b) => a.localeCompare(b,'zh'))
   summary.textContent = tracks.length + ' 张地图　/　' + runs.length + ' 趟参排'
-  for (const track of tracks) {
+  const all = tracks.concat(Object.keys(humans).filter(t => !tracks.includes(t)))
+  summary.textContent += '　/　含存档和人类单列共 ' + all.length + ' 图'
+  for (const track of all) {
     add(select,'option',track).value = track
     const section = add(board,'section')
     add(section,'h2',track)
     const grid = add(section,'div')
-    for (const env of ['官服实跑','模拟器·离线回放']) {
+    for (const env of ['官服实跑','模拟器训练']) {
       const group = runs.filter(r => r.地图 === track && r.环境 === env)
       if (!group.length) continue
       const card = add(grid,'article')
@@ -82,15 +90,30 @@ function show(rows) {
         link.title = r.BV + ' · ' + r.发布日期
       }
     }
+    if (!grid.childElementCount) add(section,'p','暂无可参排的 AI 成绩')
+    const h = humans[track]
+    const ref = add(section,'aside')
+    add(ref,'strong','人类最快 · 不分车')
+    if (!h.最快.length) add(ref,'p',h.状态)
+    for (const x of h.最快) {
+      const line = add(ref,'p',x.口径 + '　')
+      add(line,'a',x.车手 + ' ' + x.成绩 + ' ↗').href = x.出处
+      add(line,'small',x.车辆 + ' · ' + x.可信度)
+    }
+    if (track === '城镇手指') {
+      add(ref,'a','台服 IsaiahThomas 1:19.56 · 原版推断，不定最佳 ↗').href = 'https://www.youtube.com/watch?v=LSYCZ2scOp0&t=88s'
+    }
+    add(ref,'p','官服实跑　' + h.官服)
+    add(ref,'p','模拟器训练　' + h.模拟器)
   }
   select.onchange = () => {
     for (const section of board.children)
       section.hidden = !!select.value && section.firstChild.textContent !== select.value
   }
 }
-fetch('records.json').then(response => {
+Promise.all(['records.json','humans.json'].map(file => fetch(file).then(response => {
   if (!response.ok) throw Error(response.status)
   return response.json()
-}).then(show).catch(() => {summary.textContent = '读取失败，请刷新页面或下载数据。'})
+}))).then(show).catch(() => {summary.textContent = '读取失败，请刷新页面或下载数据。'})
 </script>
 </html>

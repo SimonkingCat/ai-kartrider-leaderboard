@@ -7,7 +7,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = ("官服实跑", "模拟器·离线回放")
+GROUPS = ("官服实跑", "模拟器训练")
 # 旧表没有排名列。按原片及用时匹配，避免误收同一 BV 的训练或补报。
 REVIEWED = set("""
 BV12p1czLEDw 1:35.36
@@ -118,7 +118,13 @@ def duration(row):
     return int(minutes) * 6000 + int(seconds.replace(".", ""))
 
 
-def leaders(rows):
+def reference(info):
+    if not info['最快']:
+        return info['状态']
+    return '<br>'.join(f'{x["口径"]} [{x["车手"]} {x["成绩"]}]({x["出处"]}) · {x["车辆"]} · {x["可信度"]}' for x in info['最快'])
+
+
+def leaders(rows, humans):
     groups = {}
     for row in rows:
         if row["说明"].startswith("可排名｜"):
@@ -132,6 +138,12 @@ def leaders(rows):
                 lines.append(f'| {track} | {env} | [{r["成绩"]}]({r["成绩链接"]}) '
                              f'| {r["UP昵称"]} | {r["车"] or "未注明"} |')
     print(len(rows), "条记录", len(groups), "组", sum(map(len, groups.values())), "趟参排")
+    lines.extend(["", "## 人类最快（不分车）", "",
+                  "无官方公开榜，取自原始录像结算画面。限定为本次能公开逐图查询的端游计时榜。其他版本、区服、比赛形式分列，单源含转载。点击用时查看出处。模拟器组缺同环境的人类实测，全部暂不计算差值。", "",
+                  "| 地图 | 人类最快 · 按版本、区服和测法分列 | 官服实跑对照 | 模拟器训练对照 |",
+                  "|---|---|---|---|"])
+    for track, item in humans.items():
+        lines.append(f'| {track} | {reference(item)} | {item["官服"]} | 暂无同组样本 |')
     return "\n".join(lines)
 
 
@@ -148,7 +160,15 @@ def main():
     readme = ROOT / "README.md"
     before, rest = readme.read_text(encoding="utf-8").split("<!-- board -->")
     _, after = rest.split("<!-- end -->")
-    board = f"数据截至 {stamp}（北京时间）\n\n{leaders(rows)}"
+    human_file = ROOT / "data/humans.json"
+    humans = json.loads(human_file.read_text(encoding="utf-8"))
+    for track in dict.fromkeys(r["地图"] for r in rows):
+        humans.setdefault(track, dict(最快=[], 状态="待核", 官服="待核", 模拟器="待核"))
+    for row in rows:
+        item = humans[row["地图"]]
+        row["人类最快"] = " ｜ ".join(f'{x["口径"]} {x["车手"]} {x["成绩"]} {x["车辆"]} {x["出处"]}' for x in item["最快"]) or item["状态"]
+    (ROOT / "docs/humans.json").write_bytes((json.dumps(humans, ensure_ascii=False, indent=2) + "\n").encode())
+    board = f"数据截至 {stamp}（北京时间）\n\n{leaders(rows, humans)}"
     html = ROOT / "docs/index.html"
     page = html.read_text(encoding="utf-8")
     page = re.sub(r"<time>.*?</time>", f"<time>{stamp}</time>", page)
