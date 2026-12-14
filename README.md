@@ -4,7 +4,7 @@
 
 [查看各组前五](https://simonkingcat.github.io/ai-kartrider-leaderboard/) · [提交成绩](https://github.com/SimonkingCat/ai-kartrider-leaderboard/issues/new?template=record.yml) · [CSV](data/records.csv) · [JSON](data/records.json)
 
-第 2 期视频介绍本次榜首变化。
+[第 2 期视频（BV1ZJC9z3E7K）](https://www.bilibili.com/video/BV1ZJC9z3E7K/)介绍本次榜首变化。
 
 ## 各图各组当前第一
 
@@ -72,7 +72,7 @@
 
 ## 投稿与纠错
 
-填写 [成绩投稿表](https://github.com/SimonkingCat/ai-kartrider-leaderboard/issues/new?template=record.yml)，或在 [BV1DeyNz8EhS 评论区](https://www.bilibili.com/video/BV1DeyNz8EhS/#reply) 留下原片 BV、分 P、地图、环境和结算时间点。纠错请附原记录和可复查的依据。
+填写 [成绩投稿表](https://github.com/SimonkingCat/ai-kartrider-leaderboard/issues/new?template=record.yml)，或在 [BV1ZJC9z3E7K 评论区](https://www.bilibili.com/video/BV1ZJC9z3E7K/#reply) 留下原片 BV、分 P、地图、环境和结算时间点。纠错请附原记录和可复查的依据。
 
 每小时追踪 B 站新投稿，核实后更新榜单，每期发布视频。Git 提交历史保留每次变更。
 
