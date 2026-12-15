@@ -55,6 +55,14 @@ BV1deC2zmEPk 1:24.57
 BV1x8C1zaE7R 1:38.19
 BV1upC1zTEaN 1:17.66
 BV1csCUzYEiX 1:30.27
+BV1cQCQzrEGd 1:29.96
+BV1obUFzAEwP 1:48.96
+BV1cjUFzGEm7 1:54.92
+BV1QgCXztEfn 1:29.36
+BV1DcCdzwEKM 1:21.10
+BV1zjUuzAEbu 1:04.25
+BV1KPUuzGEU4 1:29.98
+BV1vLUAzzEfY 1:20.03
 """.strip().splitlines())
 
 
@@ -92,6 +100,12 @@ def convert(row):
             note += "，101.5 秒榜面显示最终成绩"
     elif bv in ("BV1sMyNzEEMN", "BV1wgCkzUEfR", "BV1Z1C1znE1c"):
         note = "来源报时，无结算画面" + ("，运行环境待核" if confidence == "推断" else "")
+    elif bv == "BV1A5UFzCEo5":
+        note = "P2 右侧仅作者报时，左侧结算属于上次成绩"
+    elif bv == "BV1w7UFzrEF3":
+        note = "同场九车，不作单车计时"
+    elif bv == "BV1cKUNzsEvB":
+        note = "无限加速，不纳入常规排名"
     elif bv == "BV1RYC2zEEwZ":
         note = "AI 驾驶与运行环境待核"
     elif bv in ("BV1cGCkz7Eub", "BV1RoCmzDE35"):
@@ -129,14 +143,15 @@ def leaders(rows, humans):
     for row in rows:
         if row["说明"].startswith("可排名｜"):
             groups.setdefault((row["地图"], row["环境"]), []).append(row)
-    lines = ["| 地图 | 环境 | 用时 ↗ | UP 主 | 赛车 |", "|---|---|---:|---|---|"]
+    lines = ["| 地图 | 环境 | 用时 ↗ | UP 主 | 赛车 | 人类最快 · 同组 |", "|---|---|---:|---|---|---|"]
     for track, env in sorted(groups):
         runs = groups[track, env]
         best = min(map(duration, runs))
         for r in runs:
             if duration(r) == best:
+                human = reference(humans[track]) if env == GROUPS[0] else "暂无同组样本"
                 lines.append(f'| {track} | {env} | [{r["成绩"]}]({r["成绩链接"]}) '
-                             f'| {r["UP昵称"]} | {r["车"] or "未注明"} |')
+                             f'| {r["UP昵称"]} | {r["车"] or "未注明"} | {human} |')
     print(len(rows), "条记录", len(groups), "组", sum(map(len, groups.values())), "趟参排")
     lines.extend(["", "## 人类最快（不分车）", "",
                   "无官方公开榜，取自原始录像结算画面。限定为本次能公开逐图查询的端游计时榜。其他版本、区服、比赛形式分列，单源含转载。点击用时查看出处。模拟器组缺同环境的人类实测，全部暂不计算差值。", "",
