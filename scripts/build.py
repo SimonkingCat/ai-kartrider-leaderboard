@@ -62,6 +62,10 @@ BV1QgCXztEfn 1:29.36
 BV1DcCdzwEKM 1:21.10
 BV1zjUuzAEbu 1:04.25
 BV1KPUuzGEU4 1:29.98
+BV1UpmSz4EfR 1:15.96
+BV1s5mDzQEA3 1:57.96
+BV1f6mmzTEaa 1:57.32
+BV1nLm2zvETy 1:03.63
 BV1vLUAzzEfY 1:20.03
 """.strip().splitlines())
 
@@ -100,6 +104,12 @@ def convert(row):
             note += "，101.5 秒榜面显示最终成绩"
     elif bv in ("BV1sMyNzEEMN", "BV1wgCkzUEfR", "BV1Z1C1znE1c"):
         note = "来源报时，无结算画面" + ("，运行环境待核" if confidence == "推断" else "")
+    elif bv == "BV1uzmUzoEas":
+        note = "P1、P2 仅见完成动画，用时取标题"
+    elif bv == "BV1qUmSzzEGt":
+        note = "理论用时，原片止于冲线前"
+    elif bv == "BV1e2m1zsEwW":
+        note = "无限模式，排除在常规组外"
     elif bv == "BV1A5UFzCEo5":
         note = "P2 右侧仅作者报时，左侧结算属于上次成绩"
     elif bv == "BV1w7UFzrEF3":
