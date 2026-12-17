@@ -67,6 +67,10 @@ BV1s5mDzQEA3 1:57.96
 BV1f6mmzTEaa 1:57.32
 BV1nLm2zvETy 1:03.63
 BV1vLUAzzEfY 1:20.03
+BV1ytmozTEUD 1:02.97
+BV1cRmZzBEAZ 1:39.08
+BV1eKmozHExd 1:38.78
+BV1oAmfzwErM 1:27.38
 """.strip().splitlines())
 
 
@@ -108,7 +112,7 @@ def convert(row):
         note = "P1、P2 仅见完成动画，用时取标题"
     elif bv == "BV1qUmSzzEGt":
         note = "理论用时，原片止于冲线前"
-    elif bv == "BV1e2m1zsEwW":
+    elif bv in ("BV1e2m1zsEwW","BV1Z9m9zQELc"):
         note = "无限模式，排除在常规组外"
     elif bv == "BV1A5UFzCEo5":
         note = "P2 右侧仅作者报时，左侧结算属于上次成绩"

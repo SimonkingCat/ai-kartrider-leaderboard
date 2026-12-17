@@ -4,6 +4,10 @@
 
 [查看各组前五](https://simonkingcat.github.io/ai-kartrider-leaderboard/) · [提交成绩](https://github.com/SimonkingCat/ai-kartrider-leaderboard/issues/new?template=record.yml) · [CSV](data/records.csv) · [JSON](data/records.json)
 
+**第 5 期更新**　模拟器训练组，矿山曲折滑坡 [1:02.97](https://www.bilibili.com/video/BV1ytmozTEUD/?t=74)（快 0.66 秒），太空蜿蜒跑道 [1:39.08](https://www.bilibili.com/video/BV1cRmZzBEAZ/?t=111)（快 2.20 秒），墓地幽暗峡谷 [1:38.78](https://www.bilibili.com/video/BV1eKmozHExd/?t=111)（首次上榜），黄金文明黄金坐标 [1:27.38](https://www.bilibili.com/video/BV1oAmfzwErM/?t=99)（首次上榜）。共 26 张赛道有参排成绩。人类对照沿用 12 月 14 日资料。
+
+[回看第 4 期（BV1u4mQzYEFU）](https://www.bilibili.com/video/BV1u4mQzYEFU/)
+
 **第 4 期更新**　模拟器训练组新成绩共 4 趟。WKC沙场拉力 [1:15.96](https://www.bilibili.com/video/BV1UpmSz4EfR/?t=94)，快 4.07 秒。森林发夹 [1:57.32](https://www.bilibili.com/video/BV1f6mmzTEaa/?t=131)，快 2.66 秒。矿山曲折滑坡 [1:03.63](https://www.bilibili.com/video/BV1nLm2zvETy/?t=74)，快 0.62 秒。矿山冶炼厂 [1:57.96](https://www.bilibili.com/video/BV1s5mDzQEA3/?t=130) 首次上榜。共 24 张地图有参排成绩。人类对照沿用 12 月 14 日资料。
 
 [回看第 3 期（BV1SfUgzpE52）](https://www.bilibili.com/video/BV1SfUgzpE52/) · [第 2 期（BV1ZJC9z3E7K）](https://www.bilibili.com/video/BV1ZJC9z3E7K/)
@@ -15,7 +19,7 @@
 ## 各图各组当前第一
 
 <!-- board -->
-数据截至 2026-12-17 01:43（北京时间）
+数据截至 2026-12-18 01:46（北京时间）
 
 | 地图 | 环境 | 用时 ↗ | UP 主 | 赛车 | 人类最快 · 同组 |
 |---|---|---:|---|---|---|
@@ -29,8 +33,9 @@
 | 城镇破碎手指 | 模拟器训练 | [1:17.66](https://www.bilibili.com/video/BV1upC1zTEaN/?t=90) | 明山与 | 光明骑士 迅（原厂） | 暂无同组样本 |
 | 城镇高速公路 | 官服实跑 | [1:34.21](https://www.bilibili.com/video/BV1oekhzBE5H/?t=101) | 5tar1ight | 无改 | PC·台服·计时赛·新S2·2圈 [Orange 1:33.57](https://www.youtube.com/watch?v=55KBn8UIuTY&t=122s) · 遊俠9，改，新S2，2圈，等级未明，竞速，未见道具，飞宠未明 · 单源<br>PC·国服·比赛·两车 [金龙yo 1:33.81](https://www.bilibili.com/video/BV1M3kYzAERY/?p=1&t=117) · 天蝎迅，大改，两车，圈数未明确，等级未明，速度档未明，竞速，未见道具，飞宠未明 · 单源<br>PC·国服·比赛·三车 [所说说 1:35.72](https://www.bilibili.com/video/BV1MMCAz2E5p/?p=1&t=127) · 天蝎迅，大改，三车，圈数未明确，等级未明，速度档未明，竞速，未见道具，飞宠未明 · 单源<br>PC·国服·实跑·统合·2圈 [间 1:34.38](https://www.bilibili.com/video/BV1ETcSzREjd/?p=1&t=105) · 诛仙四剑迅，原版，统合，2圈，等级未明，速度档未明，竞速，未见道具，飞宠未明 · 确证 |
 | 城镇高速公路 | 模拟器训练 | [1:29.96](https://www.bilibili.com/video/BV1cQCQzrEGd/?t=99) | whoiszero_ | 疾影 迅，无改 | 暂无同组样本 |
+| 墓地幽暗峡谷 | 模拟器训练 | [1:38.78](https://www.bilibili.com/video/BV1eKmozHExd/?t=111) | 浅度学习_ | 黄金风翼 V1，原版无改 | 暂无同组样本 |
 | 大城堡秘密地下室 | 模拟器训练 | [1:50.84](https://www.bilibili.com/video/BV1uw1mzjEUU/?t=120) | 浅度学习_ | 光明骑士 迅，原版无改 | 暂无同组样本 |
-| 太空蜿蜒跑道 | 模拟器训练 | [1:41.28](https://www.bilibili.com/video/BV1DUCtzxEKL/?t=113) | zhenyuMax | 疾影 迅 | 暂无同组样本 |
+| 太空蜿蜒跑道 | 模拟器训练 | [1:39.08](https://www.bilibili.com/video/BV1cRmZzBEAZ/?t=111) | zhenyuMax | 疾影 迅 | 暂无同组样本 |
 | 森林发夹 | 模拟器训练 | [1:57.32](https://www.bilibili.com/video/BV1f6mmzTEaa/?t=131) | 云霄9653 | 疾影 迅，无改无宠 | 暂无同组样本 |
 | 森林崎岖下山道 | 模拟器训练 | [1:26.94](https://www.bilibili.com/video/BV1LRCizWE2e/?t=94) | skyuzo | 光明骑士 迅 | 暂无同组样本 |
 | 沙漠古老水渠 | 官服实跑 | [1:50.83](https://www.bilibili.com/video/BV1N3CGziEEV/?t=122) | 5tar1ight | 光明骑士 迅 | 待核，不定最佳 |
@@ -41,8 +46,9 @@
 | 深渊之都地平线 | 模拟器训练 | [1:17.08](https://www.bilibili.com/video/BV1Kfywz2E1v/?t=89) | 浅度学习_ | 诛仙四剑 迅，无改 | 暂无同组样本 |
 | 滨海大道赛道9 | 模拟器训练 | [0:43.90](https://www.bilibili.com/video/BV1k3CHz4EUr/?t=53) | 闪光的肉蘑菇 | 光明骑士 迅 | 暂无同组样本 |
 | 矿山冶炼厂 | 模拟器训练 | [1:57.96](https://www.bilibili.com/video/BV1s5mDzQEA3/?t=130) | 浅度学习_ | 疾影 迅，原版无改 | 暂无同组样本 |
-| 矿山曲折滑坡 | 模拟器训练 | [1:03.63](https://www.bilibili.com/video/BV1nLm2zvETy/?t=74) | qxforeverr | 黄金风翼 V1，无改无宠 | 暂无同组样本 |
+| 矿山曲折滑坡 | 模拟器训练 | [1:02.97](https://www.bilibili.com/video/BV1ytmozTEUD/?t=74) | qxforeverr | 黄金风翼 V1，无改无宠 | 暂无同组样本 |
 | 童话世界彩虹之门 | 模拟器训练 | [1:53.85](https://www.bilibili.com/video/BV1zrCpzRE4Z/?t=124) | 浅度学习_ | 无改，车型有冲突 | 暂无同组样本 |
+| 黄金文明黄金坐标 | 模拟器训练 | [1:27.38](https://www.bilibili.com/video/BV1oAmfzwErM/?t=99) | 云霄9653 | 未注明 | 暂无同组样本 |
 | 龙行华夏天门山奇观之旅 | 模拟器训练 | [1:21.23](https://www.bilibili.com/video/BV1hkC2zGEzS/?t=91) | TGG总冠军低调 | 光明骑士 迅，无飞宠 | 暂无同组样本 |
 | 龙行华夏武当山道之韵 | 模拟器训练 | [1:24.57](https://www.bilibili.com/video/BV1deC2zmEPk/?t=96) | TGG总冠军低调 | 黄金风翼 V1，无飞宠 | 暂无同组样本 |
 
@@ -104,6 +110,8 @@
 | WKC沙场拉力 | 1214 人类表暂无该图结算 | 暂无同组样本 | 暂无同组样本 |
 | 龙行华夏龙之都市 | 1214 人类表暂无该图结算 | 暂无同组样本 | 暂无同组样本 |
 | 矿山冶炼厂 | 1214 人类表暂无该图结算 | 暂无同组样本 | 暂无同组样本 |
+| 墓地幽暗峡谷 | 1214 人类表暂无该图结算 | 暂无同组样本 | 暂无同组样本 |
+| 侏罗纪恐龙岛大冒险 | 1214 人类表暂无该图结算 | 暂无同组样本 | 暂无同组样本 |
 <!-- end -->
 
 第一指本榜已收录的同图、同环境常规单车最快用时。车型、配置和控制方法可能不同。没有可比成绩的组别留空，不认定全站或世界纪录。
