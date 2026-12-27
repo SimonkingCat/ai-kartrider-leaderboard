@@ -21,7 +21,7 @@
 ## 各图当前第一
 
 <!-- board -->
-数据截至 2026-12-27 23:04（北京时间）
+数据截至 2026-12-27 23:09（北京时间）
 
 ### 总榜（摩托和卡丁车合排）
 
@@ -31,6 +31,7 @@
 | WKC狮城狂飙 | [1:47.93](https://www.bilibili.com/video/BV1WqUvzyE47/) | x5427876 | 摩托 | 环境未明确 | 低音炮 V1 · 无改、无飞宠 · 标准 · 个人计时两圈 · 模拟器（名称未注明） | 2026-12-21 |
 | WKC铃鹿赛道 | [1:39.82](https://www.bilibili.com/video/BV1ksCjzGEyN/?t=110) | x5427876 | 卡丁车 | 环境未明确 | 疾影 迅，无改无宠 | 2026-12-10 |
 | 侏罗纪恐龙岛大冒险 | [1:42.28](https://www.bilibili.com/video/BV1MrmZz7EzD/?t=114) | 四夕一大_ | 卡丁车 | 环境未明确 | 光明骑士 迅 | 2026-12-17 |
+| 像素世界圣诞秘密空间 | [1:31.44](https://www.bilibili.com/video/BV1bwUezSE7j/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-18 |
 | 冒险岛拉克兰噩梦时间塔 | [1:36.54](https://www.bilibili.com/video/BV1LiCxzdE8m/?t=107) | 四夕一大_ | 卡丁车 | 环境未明确 | 光明骑士 迅 | 2026-12-11 |
 | 冰山滑雪场 | [1:58.96](https://www.bilibili.com/video/BV1HiSTzvECM/) | 云霄9653 | 卡丁车 | 环境未明确 | 疾影（画面推断，未写明） | 2026-12-25 |
 | 冰河冰峰裂谷 | [1:28.16](https://www.bilibili.com/video/BV1jTC1z7EiZ/?t=98) | 28岁老登儿 | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-13 |
@@ -38,8 +39,9 @@
 | 刀剑云中峡谷 | [1:28.76](https://www.bilibili.com/video/BV1K4UyzVEmM/) | _WAKER_ | 未注明 | 环境未明确 | 未注明 | 2026-12-22 |
 | 刀剑龙之路 | [0:56.97](https://www.bilibili.com/video/BV1HhSAzpEk8/) | Pionxzh | 卡丁车 | 模拟器训练 | 光明骑士 迅 · 无改、无飞宠 · 标准 · 个人计时单圈 · KartSim | 2026-12-21 |
 | 力宝环道 | [1:42.92](https://www.bilibili.com/video/BV1sWkZzcErJ/?t=113) | 一只小笨比w | 摩托 | 环境未明确 | 低音炮 | 2026-12-08 |
-| 城镇万里长城 | [1:32.38](https://www.bilibili.com/video/BV1BtUVz3EDT/) | Black·Lotus. | 摩托 | 环境未明确 | 低音炮V1 | 2026-12-19 |
+| 城镇万里长城 | [1:31.92](https://www.bilibili.com/video/BV1TnUkzzEiY/) | 轩辕仙剑 | 摩托 | 模拟器训练 | 低音炮 V1 | 2026-12-22 |
 | 城镇公路 | [1:01.69](https://www.bilibili.com/video/BV1JqSAzEEFF/) | Black·Lotus. | 摩托 | 环境未明确 | 低音炮V1 | 2026-12-21 |
+| 城镇命运之桥 | [1:51.28](https://www.bilibili.com/video/BV1YyCDz4EJi/) | 云霄9653 | 卡丁车 | 环境未明确 | 极影，无改无鸟 | 2026-12-14 |
 | 城镇手指 | [1:11.68](https://www.bilibili.com/video/BV1iWUrzmEra/) | Black·Lotus. | 摩托 | 环境未明确 | 低音炮V1 | 2026-12-22 |
 | 城镇极限竞技场 | [1:30.57](https://www.bilibili.com/video/BV1yWU7z8E39/) | Black·Lotus. | 摩托 | 环境未明确 | 低音炮V1 | 2026-12-19 |
 | 城镇破碎手指 | [1:17.66](https://www.bilibili.com/video/BV1upC1zTEaN/?t=90) | 明山与 | 卡丁车 | 模拟器训练 | 光明骑士 迅（原厂） | 2026-12-13 |
@@ -50,9 +52,10 @@
 | 墓地绝望之地下墓穴 | [2:39.73](https://www.bilibili.com/video/BV135Stz3EUm/) | 腹黑的轩轩 | 摩托 | 环境未明确 | 低音炮 V1，无改 | 2026-12-24 |
 | 大城堡秘密地下室 | [1:47.85](https://www.bilibili.com/video/BV1k2SFzyEj3/) | 浅度学习_ | 卡丁车 | 模拟器训练 | 疾影 | 2026-12-21 |
 | 大海盗船长 | [3:07.37](https://www.bilibili.com/video/BV1GYC9zaEaM/?t=200) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-14 |
-| 太空回旋走廊 | [0:49.50](https://www.bilibili.com/video/BV1UVCDzmEnJ/?t=62) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-14 |
+| 太空回旋走廊 | [0:47.74](https://www.bilibili.com/video/BV1MYUDzYESH/?t=54) | Joein | 卡丁车 | 模拟器训练 | 疾影 迅，无改无鸟 | 2026-12-23 |
 | 太空蜿蜒跑道 | [1:39.08](https://www.bilibili.com/video/BV1cRmZzBEAZ/?t=111) | zhenyuMax | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-17 |
 | 奥林匹斯神殿 | [1:59.76](https://www.bilibili.com/video/BV1pRS7zAESD/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-26 |
+| 工厂像素工厂玩具世界 | [1:03.99](https://www.bilibili.com/video/BV17wStzJE8e/) | 云霄9653 | 卡丁车 | 环境未明确 | 疾影，无改无鸟 | 2026-12-24 |
 | 工厂未完成的第五区 | [1:08.49](https://www.bilibili.com/video/BV1bhUqz4Ecz/) | 浅度学习_ | 卡丁车 | 模拟器训练 | 光明骑士 | 2026-12-19 |
 | 月光之城秘密通道 | [1:44.44](https://www.bilibili.com/video/BV19omSzPE3J/?t=118) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-16 |
 | 森林发夹 | [1:56.97](https://www.bilibili.com/video/BV1sjUVzSEM9/) | Black·Lotus. | 摩托 | 环境未明确 | 低音炮V1 | 2026-12-19 |
@@ -64,6 +67,7 @@
 | 沙漠旋转工地 | [1:47.08](https://www.bilibili.com/video/BV15AkZz1ES6/?t=115) | foreflying | 卡丁车 | 模拟器训练 | 白骑士，无改 | 2026-12-08 |
 | 沙漠被遗忘的记忆 | [2:25.88](https://www.bilibili.com/video/BV1viUfzYEDH/) | 穆穆穆穆穆kol | 未注明 | 环境未明确 | 未注明 | 2026-12-21 |
 | 沙漠金字塔 | [1:21.10](https://www.bilibili.com/video/BV1DcCdzwEKM/?t=92) | 风间小得 | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-14 |
+| 海底神殿 | [2:04.76](https://www.bilibili.com/video/BV1KjUSzxEVe/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-23 |
 | 海盗宝藏迷宫 | [1:43.85](https://www.bilibili.com/video/BV1gPSMzjEMD/) | 腹黑的轩轩 | 摩托 | 环境未明确 | 低音炮 V1，无改 | 2026-12-25 |
 | 海盗峭壁瞭望塔 | [1:29.68](https://www.bilibili.com/video/BV1eFSGzvEQ2/) | 腹黑的轩轩 | 摩托 | 环境未明确 | 低音炮 V1，无改 | 2026-12-25 |
 | 海盗破裂海浪 | [1:25.79](https://www.bilibili.com/video/BV1f5SezeEGq/) | 腹黑的轩轩 | 摩托 | 环境未明确 | 低音炮 V1，无改 | 2026-12-25 |
@@ -85,8 +89,8 @@
 | 龙行华夏日光城 | [1:32.89](https://www.bilibili.com/video/BV1kMSszmEns/) | 腹黑的轩轩 | 摩托 | 环境未明确 | 低音炮 V1，无改 | 2026-12-24 |
 | 龙行华夏武当山道之韵 | [1:23.52](https://www.bilibili.com/video/BV1g8UUzoENu/) | x5427876 | 卡丁车 | 环境未明确 | 黄金风翼 | 2026-12-23 |
 | 龙行华夏街头狂飙 | [1:57.20](https://www.bilibili.com/video/BV1AeC1zfESY/?t=130) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-14 |
-| 龙行华夏龙之遗迹 | [1:30.96](https://www.bilibili.com/video/BV1wZUpzkEuz/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-20 |
-| 龙行华夏龙之都市 | [1:21.37](https://www.bilibili.com/video/BV1BrmmziEBx/?t=94) | 来回横跳张三 | 卡丁车 | 环境未明确 | 光明骑士 迅，无改无宠 | 2026-12-16 |
+| 龙行华夏龙之遗迹 | [1:30.96](https://www.bilibili.com/video/BV1wZUpzkEuz/) | 云霄9653 | 卡丁车 | 模拟器训练 | 未注明 | 2026-12-20 |
+| 龙行华夏龙之都市 | [1:17.90](https://www.bilibili.com/video/BV1ziUJzFEZi/) | 云霄9653 | 卡丁车 | 模拟器训练 | 未注明 | 2026-12-20 |
 
 ### 卡丁车榜（不含摩托，车型未注明的不排）
 
@@ -95,6 +99,7 @@
 | WKC沙场拉力 | [1:20.03](https://www.bilibili.com/video/BV1vLUAzzEfY/?t=92) | x5427876 | 卡丁车 | 模拟器训练 | 疾影 迅，无改无宠 | 2026-12-15 |
 | WKC铃鹿赛道 | [1:39.82](https://www.bilibili.com/video/BV1ksCjzGEyN/?t=110) | x5427876 | 卡丁车 | 环境未明确 | 疾影 迅，无改无宠 | 2026-12-10 |
 | 侏罗纪恐龙岛大冒险 | [1:42.28](https://www.bilibili.com/video/BV1MrmZz7EzD/?t=114) | 四夕一大_ | 卡丁车 | 环境未明确 | 光明骑士 迅 | 2026-12-17 |
+| 像素世界圣诞秘密空间 | [1:31.44](https://www.bilibili.com/video/BV1bwUezSE7j/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-18 |
 | 冒险岛拉克兰噩梦时间塔 | [1:36.54](https://www.bilibili.com/video/BV1LiCxzdE8m/?t=107) | 四夕一大_ | 卡丁车 | 环境未明确 | 光明骑士 迅 | 2026-12-11 |
 | 冰山滑雪场 | [1:58.96](https://www.bilibili.com/video/BV1HiSTzvECM/) | 云霄9653 | 卡丁车 | 环境未明确 | 疾影（画面推断，未写明） | 2026-12-25 |
 | 冰河冰峰裂谷 | [1:28.16](https://www.bilibili.com/video/BV1jTC1z7EiZ/?t=98) | 28岁老登儿 | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-13 |
@@ -103,6 +108,7 @@
 | 刀剑龙之路 | [0:56.97](https://www.bilibili.com/video/BV1HhSAzpEk8/) | Pionxzh | 卡丁车 | 模拟器训练 | 光明骑士 迅 · 无改、无飞宠 · 标准 · 个人计时单圈 · KartSim | 2026-12-21 |
 | 城镇万里长城 | [1:35.58](https://www.bilibili.com/video/BV1tvkeziEQU/?t=108) | 云霄9653 | 卡丁车 | 环境未明确 | 极影（投稿用名） | 2026-12-05 |
 | 城镇公路 | [1:03.53](https://www.bilibili.com/video/BV1ZtkhzkEXG/?t=70) | skyuzo | 卡丁车 | 模拟器训练 | 光明骑士 | 2026-12-05 |
+| 城镇命运之桥 | [1:51.28](https://www.bilibili.com/video/BV1YyCDz4EJi/) | 云霄9653 | 卡丁车 | 环境未明确 | 极影，无改无鸟 | 2026-12-14 |
 | 城镇手指 | [1:39.84](https://www.bilibili.com/video/BV1DwsB6XEPP/?t=109) | V8Context | 卡丁车 | 环境未明确 | 练习卡丁车 V1 | 2026-11-20 |
 | 城镇破碎手指 | [1:17.66](https://www.bilibili.com/video/BV1upC1zTEaN/?t=90) | 明山与 | 卡丁车 | 模拟器训练 | 光明骑士 迅（原厂） | 2026-12-13 |
 | 城镇运河 | [1:08.52](https://www.bilibili.com/video/BV1UPsB6nECv/?t=79) | V8Context | 卡丁车 | 环境未明确 | 练习卡丁车 V1 | 2026-11-20 |
@@ -111,9 +117,10 @@
 | 墓地幽暗峡谷 | [1:38.78](https://www.bilibili.com/video/BV1eKmozHExd/?t=111) | 浅度学习_ | 卡丁车 | 模拟器训练 | 黄金风翼 V1，原版无改 | 2026-12-17 |
 | 大城堡秘密地下室 | [1:47.85](https://www.bilibili.com/video/BV1k2SFzyEj3/) | 浅度学习_ | 卡丁车 | 模拟器训练 | 疾影 | 2026-12-21 |
 | 大海盗船长 | [3:07.37](https://www.bilibili.com/video/BV1GYC9zaEaM/?t=200) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-14 |
-| 太空回旋走廊 | [0:49.50](https://www.bilibili.com/video/BV1UVCDzmEnJ/?t=62) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-14 |
+| 太空回旋走廊 | [0:47.74](https://www.bilibili.com/video/BV1MYUDzYESH/?t=54) | Joein | 卡丁车 | 模拟器训练 | 疾影 迅，无改无鸟 | 2026-12-23 |
 | 太空蜿蜒跑道 | [1:39.08](https://www.bilibili.com/video/BV1cRmZzBEAZ/?t=111) | zhenyuMax | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-17 |
 | 奥林匹斯神殿 | [1:59.76](https://www.bilibili.com/video/BV1pRS7zAESD/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-26 |
+| 工厂像素工厂玩具世界 | [1:03.99](https://www.bilibili.com/video/BV17wStzJE8e/) | 云霄9653 | 卡丁车 | 环境未明确 | 疾影，无改无鸟 | 2026-12-24 |
 | 工厂未完成的第五区 | [1:08.49](https://www.bilibili.com/video/BV1bhUqz4Ecz/) | 浅度学习_ | 卡丁车 | 模拟器训练 | 光明骑士 | 2026-12-19 |
 | 月光之城秘密通道 | [1:44.44](https://www.bilibili.com/video/BV19omSzPE3J/?t=118) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-16 |
 | 森林发夹 | [1:57.32](https://www.bilibili.com/video/BV1f6mmzTEaa/?t=131) | 云霄9653 | 卡丁车 | 模拟器训练 | 疾影 迅，无改无宠 | 2026-12-16 |
@@ -122,6 +129,7 @@
 | 沙漠古老水渠 | [1:32.99](https://www.bilibili.com/video/BV17BUbzSExh/) | 浅度学习_ | 卡丁车 | 模拟器训练 | 疾影 | 2026-12-18 |
 | 沙漠旋转工地 | [1:47.08](https://www.bilibili.com/video/BV15AkZz1ES6/?t=115) | foreflying | 卡丁车 | 模拟器训练 | 白骑士，无改 | 2026-12-08 |
 | 沙漠金字塔 | [1:21.10](https://www.bilibili.com/video/BV1DcCdzwEKM/?t=92) | 风间小得 | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-14 |
+| 海底神殿 | [2:04.76](https://www.bilibili.com/video/BV1KjUSzxEVe/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-23 |
 | 海盗宝藏迷宫 | [1:48.96](https://www.bilibili.com/video/BV1obUFzAEwP/?t=121) | 浅度学习_ | 卡丁车 | 模拟器训练 | 疾影 迅，原版无改 | 2026-12-15 |
 | 海盗绝壁海湾 | [1:46.89](https://www.bilibili.com/video/BV155CozGEi6/?t=117) | TGG总冠军低调 | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-12 |
 | 深渊之都地平线 | [1:17.08](https://www.bilibili.com/video/BV1Kfywz2E1v/?t=89) | 浅度学习_ | 卡丁车 | 模拟器训练 | 诛仙四剑 迅，无改 | 2026-12-12 |
@@ -136,10 +144,10 @@
 | 龙行华夏日光城 | [1:42.19](https://www.bilibili.com/video/BV1HKC7z5ENH/?t=113) | 黑桃饼V | 卡丁车 | 环境未明确 | 疾影 迅，无改无鸟 | 2026-12-10 |
 | 龙行华夏武当山道之韵 | [1:23.52](https://www.bilibili.com/video/BV1g8UUzoENu/) | x5427876 | 卡丁车 | 环境未明确 | 黄金风翼 | 2026-12-23 |
 | 龙行华夏街头狂飙 | [1:57.20](https://www.bilibili.com/video/BV1AeC1zfESY/?t=130) | Black·Lotus. | 卡丁车 | 环境未明确 | 疾影 迅，无改 | 2026-12-14 |
-| 龙行华夏龙之遗迹 | [1:30.96](https://www.bilibili.com/video/BV1wZUpzkEuz/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-20 |
-| 龙行华夏龙之都市 | [1:21.37](https://www.bilibili.com/video/BV1BrmmziEBx/?t=94) | 来回横跳张三 | 卡丁车 | 环境未明确 | 光明骑士 迅，无改无宠 | 2026-12-16 |
+| 龙行华夏龙之遗迹 | [1:30.96](https://www.bilibili.com/video/BV1wZUpzkEuz/) | 云霄9653 | 卡丁车 | 模拟器训练 | 未注明 | 2026-12-20 |
+| 龙行华夏龙之都市 | [1:17.90](https://www.bilibili.com/video/BV1ziUJzFEZi/) | 云霄9653 | 卡丁车 | 模拟器训练 | 未注明 | 2026-12-20 |
 
-另有 14 趟只见标题、结算画面待核，网页上列在名次后面，不占名次。
+另有 8 趟只见标题、结算画面待核，网页上列在名次后面，不占名次。
 
 ## 人类最快（不分车）
 
@@ -219,6 +227,7 @@
 | 墓地绝望之地下墓穴 | 待核 | 待核 | 暂无同组样本 |
 | 矿山矿物传送带 | 待核 | 待核 | 暂无同组样本 |
 | 海盗峭壁瞭望塔 | 待核 | 待核 | 暂无同组样本 |
+| 像素世界圣诞秘密空间 | 待核 | 待核 | 暂无同组样本 |
 <!-- end -->
 
 第一指本榜已收录的同图常规单车最快用时，不分环境（待核成绩不算）。车型、配置和控制方法可能不同。没有可比成绩的组别留空，不认定全站或世界纪录。
