@@ -34,14 +34,14 @@ def table(rows, humans, kart_only):
         if row["说明"].startswith("可排名｜") and (not kart_only or row["车型"] == "卡丁车"):
             best.setdefault(row["地图"], []).append(row)
     title = dict(ENVS)
-    lines = ["| 地图 | 用时 ↗ | UP 主 | 车型 | 环境 | 赛车 |", "|---|---:|---|---|---|---|"]
+    lines = ["| 地图 | 用时 ↗ | UP 主 | 车型 | 环境 | 赛车 | 视频发布 |", "|---|---:|---|---|---|---|---|"]
     for track in sorted(best):
         runs = best[track]
         fastest = min(map(duration, runs))
         for r in runs:
             if duration(r) == fastest:
                 lines.append(f'| {track} | [{r["成绩"]}]({r["成绩链接"]}) | {r["UP昵称"]} | {r["车型"]} '
-                             f'| {title[r["环境"]]} | {r["车"] or "未注明"} |')
+                             f'| {title[r["环境"]]} | {r["车"] or "未注明"} | {r["发布日期"] or "未查到"} |')
     return lines, len(best)
 
 
