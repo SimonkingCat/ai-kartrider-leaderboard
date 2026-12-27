@@ -13,6 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ENVS = (("官服实跑", "官服实跑"), ("模拟器训练", "模拟器训练"), ("未明确", "环境未明确"))
+# 12-27 起不分环境，每图一个名次；环境只作标注
 
 
 def duration(row):
@@ -28,23 +29,20 @@ def reference(info):
 
 
 def table(rows, humans, kart_only):
-    groups = {}
+    best = {}
     for row in rows:
         if row["说明"].startswith("可排名｜") and (not kart_only or row["车型"] == "卡丁车"):
-            groups.setdefault((row["地图"], row["环境"]), []).append(row)
-    order = [e for e, _ in ENVS]
+            best.setdefault(row["地图"], []).append(row)
     title = dict(ENVS)
-    lines = ["| 地图 | 环境 | 用时 ↗ | UP 主 | 车型 | 赛车 | 人类最快 · 同组 |",
-             "|---|---|---:|---|---|---|---|"]
-    for track, env in sorted(groups, key=lambda k: (k[0], order.index(k[1]))):
-        runs = groups[track, env]
-        best = min(map(duration, runs))
+    lines = ["| 地图 | 用时 ↗ | UP 主 | 车型 | 环境 | 赛车 |", "|---|---:|---|---|---|---|"]
+    for track in sorted(best):
+        runs = best[track]
+        fastest = min(map(duration, runs))
         for r in runs:
-            if duration(r) == best:
-                human = reference(humans[track]) if env == "官服实跑" else "暂无同组样本"
-                lines.append(f'| {track} | {title[env]} | [{r["成绩"]}]({r["成绩链接"]}) | {r["UP昵称"]} '
-                             f'| {r["车型"]} | {r["车"] or "未注明"} | {human} |')
-    return lines, len(groups)
+            if duration(r) == fastest:
+                lines.append(f'| {track} | [{r["成绩"]}]({r["成绩链接"]}) | {r["UP昵称"]} | {r["车型"]} '
+                             f'| {title[r["环境"]]} | {r["车"] or "未注明"} |')
+    return lines, len(best)
 
 
 def main():
@@ -66,7 +64,7 @@ def main():
     total, n_all = table(rows, humans, False)
     kart, n_kart = table(rows, humans, True)
     pending = sum(r["说明"].startswith("待核｜") for r in rows)
-    print(len(rows), "条记录", n_all, "组有榜首（总榜）", n_kart, "组（卡丁车榜）", pending, "条待核")
+    print(len(rows), "条记录", n_all, "张图有第一（总榜）", n_kart, "张图（卡丁车榜）", pending, "条待核")
     board = "\n".join([f"数据截至 {stamp}（北京时间）", "", "### 总榜（摩托和卡丁车合排）", "", *total, "",
                        "### 卡丁车榜（不含摩托，车型未注明的不排）", "", *kart, "",
                        f"另有 {pending} 趟只见标题、结算画面待核，网页上列在名次后面，不占名次。", "",
