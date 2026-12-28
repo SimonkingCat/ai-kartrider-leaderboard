@@ -50,6 +50,7 @@ small.date{color:#edbd58}li.pending b{font-size:13px;color:#edbd58}li.pending a{
 </header>
 <div class="bar"><strong id="summary" role="status">读取成绩中…</strong><select aria-label="选择地图"><option value="">全部地图</option></select></div>
 <div id="board"></div>
+<p class="note">本页用 LibreCounter 统计访问次数和入口，不放 cookie，<a href="https://librecounter.org/simonkingcat.github.io/show">统计结果公开</a>。</p>
 </main>
 <script>
 const select = document.querySelector('select')
@@ -138,5 +139,25 @@ Promise.all(['records.json','humans.json'].map(file => fetch(file).then(response
   if (!response.ok) throw Error(response.status)
   return response.json()
 }))).then(d => {DATA = d; show()}).catch(() => {summary.textContent = '读取失败，请刷新页面或下载数据。'})
+// 访问计数：榜单照常打开，计数在页面读完以后才发，失败了也不影响榜单。
+// 只记次数和入口（B站、GitHub、直接打开等），不放 cookie。结果公开：https://librecounter.org/simonkingcat.github.io/show
+window.addEventListener('load', () => setTimeout(() => {
+  try {
+    if (location.hostname !== 'simonkingcat.github.io') return
+    const tag = (new URLSearchParams(location.search).get('from') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20)
+    const host = document.referrer ? new URL(document.referrer).hostname : ''
+    const is = name => host === name || host.endsWith('.' + name)
+    const source = tag ? 'link-' + tag
+      : !host ? 'direct'
+      : is('bilibili.com') || is('b23.tv') ? 'bilibili'
+      : is('github.com') ? 'github'
+      : host === location.hostname ? 'reload'
+      : 'site-' + host
+    const page = 'https://simonkingcat.github.io/kart/' + source
+    const ping = new Image()
+    ping.referrerPolicy = 'no-referrer'
+    ping.src = 'https://librecounter.org/count?url=' + encodeURIComponent(page) + '&userAgent=' + encodeURIComponent(navigator.userAgent)
+  } catch {}
+}, 0))
 </script>
 </html>
