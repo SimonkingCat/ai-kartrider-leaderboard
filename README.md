@@ -21,7 +21,7 @@
 ## 各图当前第一
 
 <!-- board -->
-数据截至 2026-12-28 13:37（北京时间）
+数据截至 2026-12-28 13:45（北京时间）
 
 ### 总榜（摩托和卡丁车合排）
 
@@ -108,12 +108,12 @@
 | 刀剑云中峡谷 | [1:29.36](https://www.bilibili.com/video/BV1QgCXztEfn/?t=101) | 浅度学习_ | 卡丁车 | 模拟器训练 | 黄金风翼 V1，原版无改 | 2026-12-14 |
 | 刀剑龙之路 | [0:56.97](https://www.bilibili.com/video/BV1HhSAzpEk8/) | Pionxzh | 卡丁车 | 模拟器训练 | 光明骑士 迅 · 无改、无飞宠 · 标准 · 个人计时单圈 · KartSim | 2026-12-21 |
 | 城镇万里长城 | [1:35.58](https://www.bilibili.com/video/BV1tvkeziEQU/?t=108) | 云霄9653 | 卡丁车 | 环境未明确 | 极影（投稿用名） | 2026-12-05 |
-| 城镇公路 | [1:03.53](https://www.bilibili.com/video/BV1ZtkhzkEXG/?t=70) | skyuzo | 卡丁车 | 模拟器训练 | 光明骑士 | 2026-12-05 |
+| 城镇公路 | [1:02.25](https://www.bilibili.com/video/BV1P142147cs/) | 浅度学习_ | 卡丁车 | 环境未明确 | 光明骑士 迅，无改 | 2026-12-28 |
 | 城镇命运之桥 | [1:51.28](https://www.bilibili.com/video/BV1YyCDz4EJi/) | 云霄9653 | 卡丁车 | 环境未明确 | 极影，无改无鸟 | 2026-12-14 |
 | 城镇手指 | [1:39.84](https://www.bilibili.com/video/BV1DwsB6XEPP/?t=109) | V8Context | 卡丁车 | 环境未明确 | 练习卡丁车 V1 | 2026-11-20 |
 | 城镇破碎手指 | [1:17.66](https://www.bilibili.com/video/BV1upC1zTEaN/?t=90) | 明山与 | 卡丁车 | 模拟器训练 | 光明骑士 迅（原厂） | 2026-12-13 |
 | 城镇运河 | [1:08.52](https://www.bilibili.com/video/BV1UPsB6nECv/?t=79) | V8Context | 卡丁车 | 环境未明确 | 练习卡丁车 V1 | 2026-11-20 |
-| 城镇高速公路 | [1:29.96](https://www.bilibili.com/video/BV1cQCQzrEGd/?t=99) | whoiszero_ | 卡丁车 | 模拟器训练 | 疾影 迅，无改 | 2026-12-14 |
+| 城镇高速公路 | [1:29.93](https://www.bilibili.com/video/BV1UW2nzgE3g/) | bili_75262252543 | 卡丁车 | 模拟器训练 | 疾影 迅，无改 | 2026-12-28 |
 | 墓地亡者之爪 | [1:42.69](https://www.bilibili.com/video/BV1ZvCTzCEev/?t=416) | opwsuuu | 卡丁车 | 环境未明确 | 光明骑士 迅 | 2026-12-06 |
 | 墓地幽暗峡谷 | [1:38.78](https://www.bilibili.com/video/BV1eKmozHExd/?t=111) | 浅度学习_ | 卡丁车 | 模拟器训练 | 黄金风翼 V1，原版无改 | 2026-12-17 |
 | 大城堡秘密地下室 | [1:47.85](https://www.bilibili.com/video/BV1k2SFzyEj3/) | 浅度学习_ | 卡丁车 | 环境未明确 | 疾影 | 2026-12-21 |
