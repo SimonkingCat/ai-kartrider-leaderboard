@@ -21,7 +21,7 @@
 ## 各图当前第一
 
 <!-- board -->
-数据截至 2026-12-28 13:13（北京时间）
+数据截至 2026-12-28 13:37（北京时间）
 
 ### 总榜（摩托和卡丁车合排）
 
@@ -65,7 +65,7 @@
 | 沙漠古老水渠 | [1:32.99](https://www.bilibili.com/video/BV17BUbzSExh/) | 浅度学习_ | 卡丁车 | 环境未明确 | 疾影 | 2026-12-18 |
 | 沙漠巨大炼油厂 | [1:56.62](https://www.bilibili.com/video/BV1yPUDzpE6U/) | Black·Lotus. | 摩托 | 环境未明确 | 低音炮V1 | 2026-12-23 |
 | 沙漠旋转工地 | [1:47.08](https://www.bilibili.com/video/BV15AkZz1ES6/?t=115) | foreflying | 卡丁车 | 模拟器训练 | 白骑士，无改 | 2026-12-08 |
-| 沙漠被遗忘的记忆 | [2:25.88](https://www.bilibili.com/video/BV1viUfzYEDH/) | 穆穆穆穆穆kol | 未注明 | 环境未明确 | 未注明 | 2026-12-21 |
+| 沙漠被遗忘的记忆 | [2:25.88](https://www.bilibili.com/video/BV1viUfzYEDH/) | 穆穆穆穆穆kol | 卡丁车 | 环境未明确 | 光明骑士 迅，原车无改 | 2026-12-21 |
 | 沙漠金字塔 | [1:21.10](https://www.bilibili.com/video/BV1DcCdzwEKM/?t=92) | 风间小得 | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-14 |
 | 海底神殿 | [2:04.76](https://www.bilibili.com/video/BV1KjUSzxEVe/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-23 |
 | 海盗宝藏迷宫 | [1:43.85](https://www.bilibili.com/video/BV1gPSMzjEMD/) | 腹黑的轩轩 | 摩托 | 环境未明确 | 低音炮 V1，无改 | 2026-12-25 |
@@ -129,6 +129,7 @@
 | 森林游击场 | [1:30.86](https://www.bilibili.com/video/BV15aCWzDEAN/?t=106) | 魏纨绔 | 卡丁车 | 环境未明确 | 油漆滚筒 V1 | 2026-12-11 |
 | 沙漠古老水渠 | [1:32.99](https://www.bilibili.com/video/BV17BUbzSExh/) | 浅度学习_ | 卡丁车 | 环境未明确 | 疾影 | 2026-12-18 |
 | 沙漠旋转工地 | [1:47.08](https://www.bilibili.com/video/BV15AkZz1ES6/?t=115) | foreflying | 卡丁车 | 模拟器训练 | 白骑士，无改 | 2026-12-08 |
+| 沙漠被遗忘的记忆 | [2:25.88](https://www.bilibili.com/video/BV1viUfzYEDH/) | 穆穆穆穆穆kol | 卡丁车 | 环境未明确 | 光明骑士 迅，原车无改 | 2026-12-21 |
 | 沙漠金字塔 | [1:21.10](https://www.bilibili.com/video/BV1DcCdzwEKM/?t=92) | 风间小得 | 卡丁车 | 模拟器训练 | 疾影 迅 | 2026-12-14 |
 | 海底神殿 | [2:04.76](https://www.bilibili.com/video/BV1KjUSzxEVe/) | 云霄9653 | 卡丁车 | 环境未明确 | 未注明 | 2026-12-23 |
 | 海盗宝藏迷宫 | [1:48.96](https://www.bilibili.com/video/BV1obUFzAEwP/?t=121) | 浅度学习_ | 卡丁车 | 模拟器训练 | 疾影 迅，原版无改 | 2026-12-15 |
