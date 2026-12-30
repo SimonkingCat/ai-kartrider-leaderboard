@@ -81,8 +81,9 @@ def main():
     for folder in (ROOT / "data", ROOT / "docs"):
         (folder / "records.json").write_bytes(payload)
         (folder / "humans.json").write_bytes((json.dumps(humans, ensure_ascii=False, indent=2) + "\n").encode())
-    html = ROOT / "docs/index.html"
-    html.write_bytes(re.sub(r"<time>.*?</time>", f"<time>{stamp}</time>", html.read_text(encoding="utf-8")).encode())
+    for name in ("index.html", "box.html"):
+        html = ROOT / "docs" / name
+        html.write_bytes(re.sub(r"<time>.*?</time>", f"<time>{stamp}</time>", html.read_text(encoding="utf-8")).encode())
 
 
 if __name__ == "__main__":
