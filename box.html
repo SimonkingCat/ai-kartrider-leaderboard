@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纸箱车榜 · AI 跑跑卡丁车</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c0c0e;color:#fafafa;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:0 5% 4rem}
+header{border-top:7px solid #d99a4e;padding:2rem 0 1rem}
+a{color:inherit;text-underline-offset:4px}a:hover{color:#ffd9a8}
+nav{font-size:14px}
+h1{font-size:clamp(28px,5vw,48px);line-height:1.2;margin:20px 0 12px}
+p{color:#c6c6cd;font-size:15px;margin:8px 0;max-width:46em}
+section{background:#19191c;margin:28px 0 0;padding:18px 20px}
+h2{font-size:22px;margin:0 0 4px}
+ol{list-style:none;margin:12px 0;padding:0}
+li{display:flex;align-items:center;gap:14px;border-top:1px solid #343438;padding:12px 0}
+li b{color:#aaa;font:italic bold 19px monospace;min-width:2em}
+li span{flex:1;min-width:0;overflow-wrap:anywhere}
+small{display:block;color:#aaa;font-size:13px}
+li a{font:bold 20px monospace}
+li:first-child b,li:first-child a{color:#f0b26a}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0;padding-top:12px;border-top:1px solid #343438;font-size:15px}
+dt{color:#aaa}dd{margin:0}
+</style>
+<main>
+<header>
+<nav><a href="./">← 回总榜</a></nav>
+<h1>纸箱车榜</h1>
+<p>截至 <time>2026-12-30 22:00</time>（北京时间）</p>
+<p>纸箱车是游戏里的「神秘车辆」。它倒着跑比正着跑快，倒车时还能拖飘，跟别的车不是一个跑法，所以单独排，成绩不进总榜。</p>
+<p>每张图按用时排，点用时看原片。同一位 UP 主只取最快一条，都看过原片画面。训练过程里的成绩不列。</p>
+<p>真人对照取我们找到的同图纸箱车录像，可能有更快的没找到。真人录像有的写明装了部件，AI 那边装没装部件、是不是在模拟器里跑，作者大多没写，差值只作参考。</p>
+<p><a href="records.json">AI 成绩数据</a>　·　<a href="box-humans.json">真人对照数据</a></p>
+</header>
+<div id="board">读取成绩中…</div>
+</main>
+<script>
+const board = document.querySelector('#board')
+function add(parent, tag, text) {
+  const el = document.createElement(tag)
+  if (text) el.textContent = text
+  parent.append(el)
+  return el
+}
+// 换成毫秒，成绩有两位和三位小数
+function ms(time) {
+  const [m, s] = time.split(':')
+  return Math.round((Number(m) * 60 + Number(s)) * 1000)
+}
+const gap = (a, b) => (Math.abs(ms(a) - ms(b)) / 1000).toFixed(2)
+const isBox = r => /纸箱车|神秘车辆/.test(r.车)
+function show([rows, humans]) {
+  board.replaceChildren()
+  const runs = rows.filter(r => isBox(r) && r.可信度 === '确证' && !r.说明.includes('训练记录')).sort((a, b) => ms(a.成绩) - ms(b.成绩))
+  for (const track of [...new Set(runs.map(r => r.地图))].sort((a, b) => a.localeCompare(b, 'zh'))) {
+    const section = add(board, 'section')
+    add(section, 'h2', track)
+    const group = runs.filter(r => r.地图 === track)
+      .filter((r, i, list) => list.findIndex(x => x.UPmid === r.UPmid) === i)
+    const list = add(section, 'ol')
+    for (const [i, r] of group.entries()) {
+      const item = add(list, 'li')
+      add(item, 'b', String(i + 1).padStart(2, '0'))
+      const info = add(item, 'span', r.UP昵称)
+      add(info, 'small', [r.AI方法, r.发布日期 + ' 发布'].filter(Boolean).join(' · '))
+      add(item, 'a', r.成绩).href = r.成绩链接
+    }
+    const facts = add(section, 'dl')
+    const best = group[0]
+    const h = humans[track]
+    add(facts, 'dt', '真人开纸箱车')
+    const human = add(facts, 'dd')
+    if (h) {
+      add(human, 'a', h.车手 + ' ' + h.成绩).href = h.出处
+      human.append('（' + h.发布日期 + '）')
+      human.append('，AI ' + (ms(best.成绩) < ms(h.成绩) ? '快 ' : '慢 ') + gap(best.成绩, h.成绩) + ' 秒')
+      add(human, 'small', h.说明)
+    } else human.textContent = '还没找到'
+    const normal = rows.filter(r => r.地图 === track && r.说明.startsWith('可排名｜')).sort((a, b) => ms(a.成绩) - ms(b.成绩))[0]
+    add(facts, 'dt', '总榜 AI 第一')
+    const usual = add(facts, 'dd')
+    if (normal) {
+      add(usual, 'a', normal.UP昵称 + ' ' + normal.成绩).href = normal.成绩链接
+      usual.append('，纸箱车' + (ms(best.成绩) < ms(normal.成绩) ? '快 ' : '慢 ') + gap(best.成绩, normal.成绩) + ' 秒')
+    } else usual.textContent = '暂无'
+  }
+}
+Promise.all(['records.json', 'box-humans.json'].map(file => fetch(file).then(response => {
+  if (!response.ok) throw Error(response.status)
+  return response.json()
+}))).then(show).catch(() => { board.textContent = '读取失败，请刷新页面。' })
+</script>
+</html>
