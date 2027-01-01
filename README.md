@@ -4,6 +4,8 @@
 
 [查看各图前五](https://simonkingcat.github.io/ai-kartrider-leaderboard/) · [卡丁车榜](https://simonkingcat.github.io/ai-kartrider-leaderboard/#kart) · [提交成绩](https://github.com/SimonkingCat/ai-kartrider-leaderboard/issues/new?template=record.yml) · [CSV](data/records.csv) · [JSON](data/records.json)
 
+[看第 12 期视频（BV1S32qzpEKB）](https://www.bilibili.com/video/BV1S32qzpEKB/)
+
 **2027 年 1 月 2 日数据更新（第 12 期）**　新收 16 趟。七张图的第一换成更快的：森林发夹 1:51.93、墓地亡者之爪 1:28.36、拉克兰噩梦时间塔 1:32.36、彩虹之门 1:50.48、城镇万里长城 1:30.78、城镇高速公路 1:26.19、意大利比萨斜塔 0:55.39。八张图首次上榜：奥林匹斯宙斯城 1:30.72、堕仙居所 1:36.96、奥丁宫殿 1:32.80、工厂陷阱车间 1:34.67、城镇繁荣都市 3:02.44、龙之运河 1:49.26、黄山赛道 1:10.76、浮空要塞 1:20.71。
 
 **12 月 30 日新增纸箱车榜**　纸箱车是游戏里的「神秘车辆」，倒着跑更快，成绩不进总榜，单独排在 [纸箱车榜](https://simonkingcat.github.io/ai-kartrider-leaderboard/box.html)。
